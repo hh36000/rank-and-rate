@@ -13,7 +13,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
 const portIndex = argv.indexOf('--port');
 const port = Number(portIndex >= 0 ? argv.splice(portIndex, 2)[1] : process.env.PORT ?? 5173);
-const input = path.resolve(argv[0] ?? path.join(ROOT, 'examples/logo-concepts/items.json'));
+const input = path.resolve(argv[0] ?? path.join(ROOT, 'examples/tech-logos/items.json'));
 const allowedHosts = new Set([
   `127.0.0.1:${port}`, `localhost:${port}`, `[::1]:${port}`,
   ...(port === 80 ? ['127.0.0.1', 'localhost', '[::1]'] : []),

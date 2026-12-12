@@ -6,7 +6,7 @@ Give it a list of anything (logo concepts, photos, names, ideas, job candidates)
 
 It's built to work with AI agents. An agent writes the items file, builds the page and hands it to you. You pick, then copy your results back, and the agent reads the ranking from plain JSON.
 
-**Try the live demo:** [Northwind logo concepts](https://hh36000.github.io/rank-and-rate/) (images + blind mode) · [Ice cream flavors](https://hh36000.github.io/rank-and-rate/ice-cream.html) (text-only)
+**Try the live demo:** [100 largest tech company logos](https://hh36000.github.io/rank-and-rate/) (images + blind mode) · [Ice cream flavors](https://hh36000.github.io/rank-and-rate/ice-cream.html) (text-only)
 
 > **Status:** version 0.2. Pairwise mode only. Thumbs up or down and score-out-of-10 modes are planned.
 
@@ -25,13 +25,13 @@ Works with Claude Code, Codex, Cursor, and other [Agent Skills](https://agentski
 Requires Node 18 or later. There are no dependencies to install.
 
 ```sh
-node bin/build.mjs examples/logo-concepts/items.json -o dist/logos.html
-open dist/logos.html
+node bin/build.mjs examples/tech-logos/items.json -o dist/tech-logos.html
+open dist/tech-logos.html
 ```
 
 Build both examples with `npm run examples`. Run the tests with `npm test`.
 
-To work on the page, run `npm run dev`. It serves the logo example at http://127.0.0.1:5173 and reloads the browser whenever you save a change. Pass another items file to serve that instead, and `--port` to run more than one at a time:
+To work on the page, run `npm run dev`. It serves the 100 tech company logos example at http://127.0.0.1:5173 and reloads the browser whenever you save a change. Pass another items file to serve that instead, and `--port` to run more than one at a time:
 
 ```sh
 npm run dev -- examples/ice-cream.json --port 5174
@@ -201,4 +201,4 @@ test/              model, build and skill tests (node --test)
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). Company logos in `examples/tech-logos/` are trademarks of their respective owners and are included for demonstration only.

@@ -1,0 +1,1408 @@
+{
+  "id": "tech-company-logos",
+  "title": "100 largest tech company logos",
+  "question": "Which tech company has the better logo?",
+  "instructions": "The 100 largest public and private tech companies. Check Ranking any time, or press H for blind mode.",
+  "items": [
+    {
+      "id": "apple",
+      "title": "Apple",
+      "image": "logos/apple.svg",
+      "description": "Consumer Hardware \u00b7 Public",
+      "tags": [
+        "Public",
+        "Consumer Hardware"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Consumer Hardware"
+      }
+    },
+    {
+      "id": "microsoft",
+      "title": "Microsoft",
+      "image": "logos/microsoft.svg",
+      "description": "Cloud & Software \u00b7 Public",
+      "tags": [
+        "Public",
+        "Cloud & Software"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Cloud & Software"
+      }
+    },
+    {
+      "id": "google",
+      "title": "Google",
+      "image": "logos/google.svg",
+      "description": "Search & AI \u00b7 Public",
+      "tags": [
+        "Public",
+        "Search & AI"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Search & AI"
+      }
+    },
+    {
+      "id": "nvidia",
+      "title": "NVIDIA",
+      "image": "logos/nvidia.svg",
+      "description": "Semiconductors & AI \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors & AI"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors & AI"
+      }
+    },
+    {
+      "id": "amazon",
+      "title": "Amazon",
+      "image": "logos/amazon.svg",
+      "description": "Cloud & Commerce \u00b7 Public",
+      "tags": [
+        "Public",
+        "Cloud & Commerce"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Cloud & Commerce"
+      }
+    },
+    {
+      "id": "spacex",
+      "title": "SpaceX",
+      "image": "logos/spacex.svg",
+      "description": "Aerospace & Starlink \u00b7 Public",
+      "tags": [
+        "Public",
+        "Aerospace & Starlink"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Aerospace & Starlink"
+      }
+    },
+    {
+      "id": "meta",
+      "title": "Meta",
+      "image": "logos/meta.svg",
+      "description": "Social & AI \u00b7 Public",
+      "tags": [
+        "Public",
+        "Social & AI"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Social & AI"
+      }
+    },
+    {
+      "id": "tsmc",
+      "title": "TSMC",
+      "image": "logos/tsmc.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "broadcom",
+      "title": "Broadcom",
+      "image": "logos/broadcom.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "anthropic",
+      "title": "Anthropic",
+      "image": "logos/anthropic.svg",
+      "description": "AI \u00b7 Public",
+      "tags": [
+        "Public",
+        "AI"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "AI"
+      }
+    },
+    {
+      "id": "tesla",
+      "title": "Tesla",
+      "image": "logos/tesla.svg",
+      "description": "EV & Robotics \u00b7 Public",
+      "tags": [
+        "Public",
+        "EV & Robotics"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "EV & Robotics"
+      }
+    },
+    {
+      "id": "openai",
+      "title": "OpenAI",
+      "image": "logos/openai.svg",
+      "description": "AI \u00b7 Private",
+      "tags": [
+        "Private",
+        "AI"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "AI"
+      }
+    },
+    {
+      "id": "samsung",
+      "title": "Samsung",
+      "image": "logos/samsung.svg",
+      "description": "Hardware & Chips \u00b7 Public",
+      "tags": [
+        "Public",
+        "Hardware & Chips"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Hardware & Chips"
+      }
+    },
+    {
+      "id": "micron",
+      "title": "Micron Technology",
+      "image": "logos/micron.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "amd",
+      "title": "AMD",
+      "image": "logos/amd.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "sk-hynix",
+      "title": "SK Hynix",
+      "image": "logos/sk-hynix.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "asml",
+      "title": "ASML",
+      "image": "logos/asml.svg",
+      "description": "Chip Equipment \u00b7 Public",
+      "tags": [
+        "Public",
+        "Chip Equipment"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Chip Equipment"
+      }
+    },
+    {
+      "id": "cisco",
+      "title": "Cisco",
+      "image": "logos/cisco.svg",
+      "description": "Networking \u00b7 Public",
+      "tags": [
+        "Public",
+        "Networking"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Networking"
+      }
+    },
+    {
+      "id": "palantir",
+      "title": "Palantir",
+      "image": "logos/palantir.svg",
+      "description": "Enterprise AI \u00b7 Public",
+      "tags": [
+        "Public",
+        "Enterprise AI"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Enterprise AI"
+      }
+    },
+    {
+      "id": "cxmt",
+      "title": "CXMT",
+      "image": "logos/cxmt.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "tencent",
+      "title": "Tencent",
+      "image": "logos/tencent.svg",
+      "description": "Internet & Gaming \u00b7 Public",
+      "tags": [
+        "Public",
+        "Internet & Gaming"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Internet & Gaming"
+      }
+    },
+    {
+      "id": "bytedance",
+      "title": "ByteDance",
+      "image": "logos/bytedance.svg",
+      "description": "Social & AI \u00b7 Private",
+      "tags": [
+        "Private",
+        "Social & AI"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "Social & AI"
+      }
+    },
+    {
+      "id": "palo-alto-networks",
+      "title": "Palo Alto Networks",
+      "image": "logos/palo-alto-networks.svg",
+      "description": "Cybersecurity \u00b7 Public",
+      "tags": [
+        "Public",
+        "Cybersecurity"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Cybersecurity"
+      }
+    },
+    {
+      "id": "oracle",
+      "title": "Oracle",
+      "image": "logos/oracle.svg",
+      "description": "Cloud & Database \u00b7 Public",
+      "tags": [
+        "Public",
+        "Cloud & Database"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Cloud & Database"
+      }
+    },
+    {
+      "id": "intel",
+      "title": "Intel",
+      "image": "logos/intel.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "ibm",
+      "title": "IBM",
+      "image": "logos/ibm.svg",
+      "description": "Enterprise & Cloud \u00b7 Public",
+      "tags": [
+        "Public",
+        "Enterprise & Cloud"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Enterprise & Cloud"
+      }
+    },
+    {
+      "id": "netflix",
+      "title": "Netflix",
+      "image": "logos/netflix.svg",
+      "description": "Streaming \u00b7 Public",
+      "tags": [
+        "Public",
+        "Streaming"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Streaming"
+      }
+    },
+    {
+      "id": "texas-instruments",
+      "title": "Texas Instruments",
+      "image": "logos/texas-instruments.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "applied-materials",
+      "title": "Applied Materials",
+      "image": "logos/applied-materials.svg",
+      "description": "Chip Equipment \u00b7 Public",
+      "tags": [
+        "Public",
+        "Chip Equipment"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Chip Equipment"
+      }
+    },
+    {
+      "id": "arista-networks",
+      "title": "Arista Networks",
+      "image": "logos/arista-networks.svg",
+      "description": "Networking \u00b7 Public",
+      "tags": [
+        "Public",
+        "Networking"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Networking"
+      }
+    },
+    {
+      "id": "crowdstrike",
+      "title": "CrowdStrike",
+      "image": "logos/crowdstrike.svg",
+      "description": "Cybersecurity \u00b7 Public",
+      "tags": [
+        "Public",
+        "Cybersecurity"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Cybersecurity"
+      }
+    },
+    {
+      "id": "lam-research",
+      "title": "Lam Research",
+      "image": "logos/lam-research.svg",
+      "description": "Chip Equipment \u00b7 Public",
+      "tags": [
+        "Public",
+        "Chip Equipment"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Chip Equipment"
+      }
+    },
+    {
+      "id": "sap",
+      "title": "SAP",
+      "image": "logos/sap.svg",
+      "description": "Enterprise Software \u00b7 Public",
+      "tags": [
+        "Public",
+        "Enterprise Software"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Enterprise Software"
+      }
+    },
+    {
+      "id": "alibaba",
+      "title": "Alibaba",
+      "image": "logos/alibaba.svg",
+      "description": "Cloud & Commerce \u00b7 Public",
+      "tags": [
+        "Public",
+        "Cloud & Commerce"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Cloud & Commerce"
+      }
+    },
+    {
+      "id": "shopify",
+      "title": "Shopify",
+      "image": "logos/shopify.svg",
+      "description": "Commerce \u00b7 Public",
+      "tags": [
+        "Public",
+        "Commerce"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Commerce"
+      }
+    },
+    {
+      "id": "databricks",
+      "title": "Databricks",
+      "image": "logos/databricks.svg",
+      "description": "Data & AI \u00b7 Private",
+      "tags": [
+        "Private",
+        "Data & AI"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "Data & AI"
+      }
+    },
+    {
+      "id": "dell",
+      "title": "Dell",
+      "image": "logos/dell.svg",
+      "description": "Hardware & Infra \u00b7 Public",
+      "tags": [
+        "Public",
+        "Hardware & Infra"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Hardware & Infra"
+      }
+    },
+    {
+      "id": "kla",
+      "title": "KLA",
+      "image": "logos/kla.svg",
+      "description": "Chip Equipment \u00b7 Public",
+      "tags": [
+        "Public",
+        "Chip Equipment"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Chip Equipment"
+      }
+    },
+    {
+      "id": "mediatek",
+      "title": "MediaTek",
+      "image": "logos/mediatek.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "arm",
+      "title": "Arm",
+      "image": "logos/arm.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "qualcomm",
+      "title": "Qualcomm",
+      "image": "logos/qualcomm.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "analog-devices",
+      "title": "Analog Devices",
+      "image": "logos/analog-devices.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "stripe",
+      "title": "Stripe",
+      "image": "logos/stripe.svg",
+      "description": "Fintech \u00b7 Private",
+      "tags": [
+        "Private",
+        "Fintech"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "Fintech"
+      }
+    },
+    {
+      "id": "applovin",
+      "title": "AppLovin",
+      "image": "logos/applovin.svg",
+      "description": "AdTech & Mobile \u00b7 Public",
+      "tags": [
+        "Public",
+        "AdTech & Mobile"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "AdTech & Mobile"
+      }
+    },
+    {
+      "id": "sony",
+      "title": "Sony",
+      "image": "logos/sony.svg",
+      "description": "Hardware & Gaming \u00b7 Public",
+      "tags": [
+        "Public",
+        "Hardware & Gaming"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Hardware & Gaming"
+      }
+    },
+    {
+      "id": "schneider-electric",
+      "title": "Schneider Electric",
+      "image": "logos/schneider-electric.svg",
+      "description": "Data Center Power \u00b7 Public",
+      "tags": [
+        "Public",
+        "Data Center Power"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Data Center Power"
+      }
+    },
+    {
+      "id": "marvell",
+      "title": "Marvell Technology",
+      "image": "logos/marvell.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "salesforce",
+      "title": "Salesforce",
+      "image": "logos/salesforce.svg",
+      "description": "Enterprise SaaS \u00b7 Public",
+      "tags": [
+        "Public",
+        "Enterprise SaaS"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Enterprise SaaS"
+      }
+    },
+    {
+      "id": "spotify",
+      "title": "Spotify",
+      "image": "logos/spotify.svg",
+      "description": "Streaming \u00b7 Public",
+      "tags": [
+        "Public",
+        "Streaming"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Streaming"
+      }
+    },
+    {
+      "id": "pdd-holdings",
+      "title": "PDD Holdings",
+      "image": "logos/pdd-holdings.svg",
+      "description": "Commerce \u00b7 Public",
+      "tags": [
+        "Public",
+        "Commerce"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Commerce"
+      }
+    },
+    {
+      "id": "fortinet",
+      "title": "Fortinet",
+      "image": "logos/fortinet.svg",
+      "description": "Cybersecurity \u00b7 Public",
+      "tags": [
+        "Public",
+        "Cybersecurity"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Cybersecurity"
+      }
+    },
+    {
+      "id": "waymo",
+      "title": "Waymo",
+      "image": "logos/waymo.svg",
+      "description": "Autonomous Vehicles \u00b7 Private",
+      "tags": [
+        "Private",
+        "Autonomous Vehicles"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "Autonomous Vehicles"
+      }
+    },
+    {
+      "id": "uber",
+      "title": "Uber",
+      "image": "logos/uber.svg",
+      "description": "Mobility & Logistics \u00b7 Public",
+      "tags": [
+        "Public",
+        "Mobility & Logistics"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Mobility & Logistics"
+      }
+    },
+    {
+      "id": "adp",
+      "title": "ADP",
+      "image": "logos/adp.svg",
+      "description": "Enterprise Software \u00b7 Public",
+      "tags": [
+        "Public",
+        "Enterprise Software"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Enterprise Software"
+      }
+    },
+    {
+      "id": "huawei",
+      "title": "Huawei",
+      "image": "logos/huawei.svg",
+      "description": "Hardware & Telecom \u00b7 Private",
+      "tags": [
+        "Private",
+        "Hardware & Telecom"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "Hardware & Telecom"
+      }
+    },
+    {
+      "id": "seagate",
+      "title": "Seagate",
+      "image": "logos/seagate.svg",
+      "description": "Storage \u00b7 Public",
+      "tags": [
+        "Public",
+        "Storage"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Storage"
+      }
+    },
+    {
+      "id": "booking",
+      "title": "Booking.com",
+      "image": "logos/booking.svg",
+      "description": "Travel Tech \u00b7 Public",
+      "tags": [
+        "Public",
+        "Travel Tech"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Travel Tech"
+      }
+    },
+    {
+      "id": "revolut",
+      "title": "Revolut",
+      "image": "logos/revolut.svg",
+      "description": "Fintech \u00b7 Private",
+      "tags": [
+        "Private",
+        "Fintech"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "Fintech"
+      }
+    },
+    {
+      "id": "advantest",
+      "title": "Advantest",
+      "image": "logos/advantest.svg",
+      "description": "Chip Equipment \u00b7 Public",
+      "tags": [
+        "Public",
+        "Chip Equipment"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Chip Equipment"
+      }
+    },
+    {
+      "id": "airbnb",
+      "title": "Airbnb",
+      "image": "logos/airbnb.svg",
+      "description": "Travel Tech \u00b7 Public",
+      "tags": [
+        "Public",
+        "Travel Tech"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Travel Tech"
+      }
+    },
+    {
+      "id": "cloudflare",
+      "title": "Cloudflare",
+      "image": "logos/cloudflare.svg",
+      "description": "Cloud & Security \u00b7 Public",
+      "tags": [
+        "Public",
+        "Cloud & Security"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Cloud & Security"
+      }
+    },
+    {
+      "id": "keyence",
+      "title": "Keyence",
+      "image": "logos/keyence.svg",
+      "description": "Industrial Automation \u00b7 Public",
+      "tags": [
+        "Public",
+        "Industrial Automation"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Industrial Automation"
+      }
+    },
+    {
+      "id": "tokyo-electron",
+      "title": "Tokyo Electron",
+      "image": "logos/tokyo-electron.svg",
+      "description": "Chip Equipment \u00b7 Public",
+      "tags": [
+        "Public",
+        "Chip Equipment"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Chip Equipment"
+      }
+    },
+    {
+      "id": "equinix",
+      "title": "Equinix",
+      "image": "logos/equinix.svg",
+      "description": "Data Centers \u00b7 Public",
+      "tags": [
+        "Public",
+        "Data Centers"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Data Centers"
+      }
+    },
+    {
+      "id": "sandisk",
+      "title": "SanDisk",
+      "image": "logos/sandisk.svg",
+      "description": "Storage \u00b7 Public",
+      "tags": [
+        "Public",
+        "Storage"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Storage"
+      }
+    },
+    {
+      "id": "snowflake",
+      "title": "Snowflake",
+      "image": "logos/snowflake.svg",
+      "description": "Data Cloud \u00b7 Public",
+      "tags": [
+        "Public",
+        "Data Cloud"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Data Cloud"
+      }
+    },
+    {
+      "id": "cambricon",
+      "title": "Cambricon",
+      "image": "logos/cambricon.svg",
+      "description": "AI Chips \u00b7 Public",
+      "tags": [
+        "Public",
+        "AI Chips"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "AI Chips"
+      }
+    },
+    {
+      "id": "foxconn",
+      "title": "Foxconn",
+      "image": "logos/foxconn.svg",
+      "description": "Hardware Manufacturing \u00b7 Public",
+      "tags": [
+        "Public",
+        "Hardware Manufacturing"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Hardware Manufacturing"
+      }
+    },
+    {
+      "id": "kioxia",
+      "title": "Kioxia",
+      "image": "logos/kioxia.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "synopsys",
+      "title": "Synopsys",
+      "image": "logos/synopsys.svg",
+      "description": "Chip Design EDA \u00b7 Public",
+      "tags": [
+        "Public",
+        "Chip Design EDA"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Chip Design EDA"
+      }
+    },
+    {
+      "id": "cadence",
+      "title": "Cadence",
+      "image": "logos/cadence.svg",
+      "description": "Chip Design EDA \u00b7 Public",
+      "tags": [
+        "Public",
+        "Chip Design EDA"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Chip Design EDA"
+      }
+    },
+    {
+      "id": "adobe",
+      "title": "Adobe",
+      "image": "logos/adobe.svg",
+      "description": "Creative Software \u00b7 Public",
+      "tags": [
+        "Public",
+        "Creative Software"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Creative Software"
+      }
+    },
+    {
+      "id": "ant-group",
+      "title": "Ant Group",
+      "image": "logos/ant-group.svg",
+      "description": "Fintech \u00b7 Private",
+      "tags": [
+        "Private",
+        "Fintech"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "Fintech"
+      }
+    },
+    {
+      "id": "xiaomi",
+      "title": "Xiaomi",
+      "image": "logos/xiaomi.svg",
+      "description": "Consumer Hardware \u00b7 Public",
+      "tags": [
+        "Public",
+        "Consumer Hardware"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Consumer Hardware"
+      }
+    },
+    {
+      "id": "servicenow",
+      "title": "ServiceNow",
+      "image": "logos/servicenow.svg",
+      "description": "Enterprise SaaS \u00b7 Public",
+      "tags": [
+        "Public",
+        "Enterprise SaaS"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Enterprise SaaS"
+      }
+    },
+    {
+      "id": "doordash",
+      "title": "DoorDash",
+      "image": "logos/doordash.svg",
+      "description": "Logistics & Delivery \u00b7 Public",
+      "tags": [
+        "Public",
+        "Logistics & Delivery"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Logistics & Delivery"
+      }
+    },
+    {
+      "id": "delta-electronics",
+      "title": "Delta Electronics",
+      "image": "logos/delta-electronics.svg",
+      "description": "Power & Hardware \u00b7 Public",
+      "tags": [
+        "Public",
+        "Power & Hardware"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Power & Hardware"
+      }
+    },
+    {
+      "id": "mercadolibre",
+      "title": "MercadoLibre",
+      "image": "logos/mercadolibre.svg",
+      "description": "Commerce & Fintech \u00b7 Public",
+      "tags": [
+        "Public",
+        "Commerce & Fintech"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Commerce & Fintech"
+      }
+    },
+    {
+      "id": "intuit",
+      "title": "Intuit",
+      "image": "logos/intuit.svg",
+      "description": "Fintech Software \u00b7 Public",
+      "tags": [
+        "Public",
+        "Fintech Software"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Fintech Software"
+      }
+    },
+    {
+      "id": "netease",
+      "title": "NetEase",
+      "image": "logos/netease.svg",
+      "description": "Gaming & Internet \u00b7 Public",
+      "tags": [
+        "Public",
+        "Gaming & Internet"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Gaming & Internet"
+      }
+    },
+    {
+      "id": "ase-group",
+      "title": "ASE Group",
+      "image": "logos/ase-group.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "monolithic-power",
+      "title": "Monolithic Power Systems",
+      "image": "logos/monolithic-power.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "infineon",
+      "title": "Infineon",
+      "image": "logos/infineon.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "nxp",
+      "title": "NXP Semiconductors",
+      "image": "logos/nxp.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "nintendo",
+      "title": "Nintendo",
+      "image": "logos/nintendo.svg",
+      "description": "Gaming \u00b7 Public",
+      "tags": [
+        "Public",
+        "Gaming"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Gaming"
+      }
+    },
+    {
+      "id": "anduril",
+      "title": "Anduril",
+      "image": "logos/anduril.svg",
+      "description": "Defense Tech \u00b7 Private",
+      "tags": [
+        "Private",
+        "Defense Tech"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "Defense Tech"
+      }
+    },
+    {
+      "id": "robinhood",
+      "title": "Robinhood",
+      "image": "logos/robinhood.svg",
+      "description": "Fintech \u00b7 Public",
+      "tags": [
+        "Public",
+        "Fintech"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Fintech"
+      }
+    },
+    {
+      "id": "ramp",
+      "title": "Ramp",
+      "image": "logos/ramp.svg",
+      "description": "Fintech \u00b7 Private",
+      "tags": [
+        "Private",
+        "Fintech"
+      ],
+      "details": {
+        "Status": "Private",
+        "Category": "Fintech"
+      }
+    },
+    {
+      "id": "datadog",
+      "title": "Datadog",
+      "image": "logos/datadog.svg",
+      "description": "Observability \u00b7 Public",
+      "tags": [
+        "Public",
+        "Observability"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Observability"
+      }
+    },
+    {
+      "id": "te-connectivity",
+      "title": "TE Connectivity",
+      "image": "logos/te-connectivity.svg",
+      "description": "Hardware & Sensors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Hardware & Sensors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Hardware & Sensors"
+      }
+    },
+    {
+      "id": "murata",
+      "title": "Murata Manufacturing",
+      "image": "logos/murata.svg",
+      "description": "Electronic Components \u00b7 Public",
+      "tags": [
+        "Public",
+        "Electronic Components"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Electronic Components"
+      }
+    },
+    {
+      "id": "naura",
+      "title": "NAURA",
+      "image": "logos/naura.svg",
+      "description": "Chip Equipment \u00b7 Public",
+      "tags": [
+        "Public",
+        "Chip Equipment"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Chip Equipment"
+      }
+    },
+    {
+      "id": "meituan",
+      "title": "Meituan",
+      "image": "logos/meituan.svg",
+      "description": "Local Commerce \u00b7 Public",
+      "tags": [
+        "Public",
+        "Local Commerce"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Local Commerce"
+      }
+    },
+    {
+      "id": "hpe",
+      "title": "Hewlett Packard Enterprise",
+      "image": "logos/hpe.svg",
+      "description": "Enterprise Infra \u00b7 Public",
+      "tags": [
+        "Public",
+        "Enterprise Infra"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Enterprise Infra"
+      }
+    },
+    {
+      "id": "smic",
+      "title": "SMIC",
+      "image": "logos/smic.svg",
+      "description": "Semiconductors \u00b7 Public",
+      "tags": [
+        "Public",
+        "Semiconductors"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Semiconductors"
+      }
+    },
+    {
+      "id": "garmin",
+      "title": "Garmin",
+      "image": "logos/garmin.svg",
+      "description": "Wearables & GPS \u00b7 Public",
+      "tags": [
+        "Public",
+        "Wearables & GPS"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Wearables & GPS"
+      }
+    },
+    {
+      "id": "lumentum",
+      "title": "Lumentum",
+      "image": "logos/lumentum.svg",
+      "description": "Optical & Photonics \u00b7 Public",
+      "tags": [
+        "Public",
+        "Optical & Photonics"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Optical & Photonics"
+      }
+    },
+    {
+      "id": "coherent",
+      "title": "Coherent",
+      "image": "logos/coherent.svg",
+      "description": "Optical & Photonics \u00b7 Public",
+      "tags": [
+        "Public",
+        "Optical & Photonics"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Optical & Photonics"
+      }
+    },
+    {
+      "id": "keysight",
+      "title": "Keysight",
+      "image": "logos/keysight.svg",
+      "description": "Test & Measurement \u00b7 Public",
+      "tags": [
+        "Public",
+        "Test & Measurement"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Test & Measurement"
+      }
+    },
+    {
+      "id": "autodesk",
+      "title": "Autodesk",
+      "image": "logos/autodesk.svg",
+      "description": "Design Software \u00b7 Public",
+      "tags": [
+        "Public",
+        "Design Software"
+      ],
+      "details": {
+        "Status": "Public",
+        "Category": "Design Software"
+      }
+    }
+  ]
+}

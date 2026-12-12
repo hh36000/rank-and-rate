@@ -11,7 +11,7 @@
     "build": "node bin/build.mjs",
     "dev": "node bin/dev.mjs",
     "test": "node --test",
-    "examples": "node bin/build.mjs examples/ice-cream.json -o dist/ice-cream.html && node bin/build.mjs examples/logo-concepts/items.json -o dist/logo-concepts.html",
+    "examples": "node bin/build.mjs examples/ice-cream.json -o dist/ice-cream.html && node bin/build.mjs examples/tech-logos/items.json -o dist/tech-logos.html",
     "skill": "node bin/sync-skill.mjs"
   },
   "engines": {

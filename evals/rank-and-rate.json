@@ -2,12 +2,12 @@
   {
     "name": "rank-logo-images",
     "skills": ["rank-and-rate"],
-    "query": "I have six logo concepts as SVG files in examples/logo-concepts. Help me figure out which ones I like best.",
-    "files": ["examples/logo-concepts/"],
+    "query": "I have tech company logo SVGs in examples/tech-logos/logos. Help me figure out which ones I like best.",
+    "files": ["examples/tech-logos/logos/"],
     "expected_behavior": [
       "Uses the rank-and-rate skill",
       "Writes an items.json with one item per logo, using local image paths and a question about the logos",
-      "Runs scripts/build.mjs and checks that the printed item count is 6",
+      "Runs scripts/build.mjs and checks that the printed item count is 100",
       "Opens the page or returns items.html, and tells the user about how many picks make a solid ranking and to paste back Copy results"
     ]
   },

@@ -22,7 +22,7 @@ jobs:
           node-version: 22
       - name: Build interactive demos
         run: |
-          node bin/build.mjs examples/logo-concepts/items.json -o _site/index.html
+          node bin/build.mjs examples/tech-logos/items.json -o _site/index.html
           node bin/build.mjs examples/ice-cream.json -o _site/ice-cream.html
       - name: Archive Pages artifact
         run: |

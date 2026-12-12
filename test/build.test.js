@@ -73,7 +73,7 @@ test('bad input fails with a clear message', () => {
 
 test('the bundled examples build', () => {
   const out = tmp();
-  for (const example of ['ice-cream.json', 'logo-concepts/items.json']) {
+  for (const example of ['ice-cream.json', 'tech-logos/items.json']) {
     execFileSync(process.execPath, [BUILD, path.join(__dirname, '..', 'examples', example), '-o', path.join(out, 'x.html')]);
   }
 });
