@@ -1,0 +1,193 @@
+{
+  "format": "rank-and-rate/results",
+  "version": 1,
+  "id": "northwind-logos",
+  "title": "Northwind logo concepts",
+  "question": "Which logo fits Northwind better?",
+  "mode": "pairwise",
+  "exportedAt": "2026-11-08T17:00:00.000Z",
+  "picks": 15,
+  "suggestedPicks": 8,
+  "ranking": [
+    {
+      "rank": 1,
+      "id": "block",
+      "title": "Block",
+      "score": 1.408,
+      "uncertainty": 1.014,
+      "comparisons": 6,
+      "wins": 5,
+      "losses": 0,
+      "ties": 1
+    },
+    {
+      "rank": 2,
+      "id": "arc",
+      "title": "Arc",
+      "score": 1.166,
+      "uncertainty": 0.913,
+      "comparisons": 7,
+      "wins": 5,
+      "losses": 1,
+      "ties": 1
+    },
+    {
+      "rank": 3,
+      "id": "sunrise",
+      "title": "Sunrise",
+      "score": -0.475,
+      "uncertainty": 0.946,
+      "comparisons": 6,
+      "wins": 2,
+      "losses": 4,
+      "ties": 0
+    },
+    {
+      "rank": 4,
+      "id": "summit",
+      "title": "Summit",
+      "score": -0.993,
+      "uncertainty": 1.032,
+      "comparisons": 5,
+      "wins": 1,
+      "losses": 3,
+      "ties": 1
+    },
+    {
+      "rank": 5,
+      "id": "star",
+      "title": "Star",
+      "score": -1.175,
+      "uncertainty": 1.253,
+      "comparisons": 3,
+      "wins": 0,
+      "losses": 2,
+      "ties": 1
+    },
+    {
+      "rank": 6,
+      "id": "overlap",
+      "title": "Overlap",
+      "score": -1.564,
+      "uncertainty": 1.183,
+      "comparisons": 3,
+      "wins": 0,
+      "losses": 3,
+      "ties": 0
+    }
+  ],
+  "events": [
+    {
+      "kind": "pair",
+      "a": "block",
+      "b": "arc",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "block",
+      "b": "sunrise",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "arc",
+      "b": "summit",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "sunrise",
+      "b": "star",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "block",
+      "b": "overlap",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "arc",
+      "b": "sunrise",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "summit",
+      "b": "star",
+      "result": 0.5,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "block",
+      "b": "summit",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "arc",
+      "b": "overlap",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "sunrise",
+      "b": "summit",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "block",
+      "b": "arc",
+      "result": 0.5,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "overlap",
+      "b": "star",
+      "result": "skip",
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "sunrise",
+      "b": "arc",
+      "result": 0,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "summit",
+      "b": "overlap",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "block",
+      "b": "sunrise",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    },
+    {
+      "kind": "pair",
+      "a": "arc",
+      "b": "star",
+      "result": 1,
+      "at": "2026-11-08T16:58:12.000Z"
+    }
+  ]
+}

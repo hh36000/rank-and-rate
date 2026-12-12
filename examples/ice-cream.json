@@ -1,0 +1,18 @@
+{
+  "title": "Ice cream flavors",
+  "question": "Which scoop would you rather have?",
+  "items": [
+    { "title": "Vanilla bean", "description": "Classic, with flecks of real vanilla.", "tags": ["classic"] },
+    { "title": "Chocolate", "description": "Rich dark cocoa.", "tags": ["classic"] },
+    { "title": "Strawberry", "description": "Made with fresh berries.", "tags": ["fruit"] },
+    { "title": "Mint chocolate chip", "description": "Cool mint with dark chocolate shavings.", "tags": ["classic"] },
+    { "title": "Salted caramel", "description": "Sweet and salty caramel swirl." },
+    { "title": "Cookies and cream", "description": "Vanilla base packed with cookie pieces." },
+    { "title": "Pistachio", "description": "Roasted pistachios, lightly salted.", "tags": ["nutty"] },
+    { "title": "Mango sorbet", "description": "Dairy-free and bright.", "tags": ["fruit", "dairy-free"] },
+    { "title": "Coffee", "description": "Cold-brew coffee ice cream." },
+    { "title": "Rocky road", "description": "Chocolate with marshmallows and almonds.", "tags": ["nutty"] },
+    { "title": "Lemon sorbet", "description": "Tart and refreshing.", "tags": ["fruit", "dairy-free"] },
+    { "title": "Butter pecan", "description": "Buttery base with toasted pecans.", "tags": ["nutty"] }
+  ]
+}

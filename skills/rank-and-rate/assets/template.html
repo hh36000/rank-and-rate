@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f7f6f3; --surface: #ffffff; --stage: #ecebe6; --ink: #18191b; --muted: #6b6e74; --faint: #9a9da3;
+  --line: #e2e0da; --accent: #2558c9; --accent-ink: #ffffff; --accent-soft: #2558c91c;
+  --shadow: 0 1px 2px #0000000d, 0 8px 24px #0000000f; --radius: 18px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e0f11; --surface: #18191c; --stage: #1c1e22; --ink: #eceef1; --muted: #9399a1; --faint: #646a72;
+    --line: #2a2d32; --accent: #86abff; --accent-ink: #0e0f11; --accent-soft: #86abff26;
+    --shadow: 0 1px 2px #0006, 0 8px 24px #0005;
+  }
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+button:disabled { opacity: .35; cursor: default; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+[hidden] { display: none !important; }
+svg { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.sr-only { position: absolute; top: 0; left: 0; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.wrap { max-width: clamp(1240px, 72vw, 1720px); margin: 0 auto; padding: 0 24px; }
+.view { display: flex; flex-direction: column; }
+#pickview { height: 100vh; height: 100dvh; padding-bottom: 20px; }
+#pickview > .bar { margin-top: auto; }
+#pickview > :last-child { margin-bottom: auto; }
+#resultsview { max-width: 800px; margin: 0 auto; padding-bottom: 40px; }
+
+/* Shared header */
+.bar { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 14px 0; }
+.bar h1 { flex: 1; min-width: 0; margin: 0; font-size: 20px; font-weight: 650; letter-spacing: -.015em; line-height: 1.25; }
+.bar h1:focus { outline: none; }
+.sub { margin: -10px 0 14px; color: var(--muted); font-size: 13px; }
+.ghost { display: inline-flex; align-items: center; gap: 6px; border: 0; background: transparent; border-radius: 10px; padding: 8px 10px; font-size: 14px; font-weight: 550; color: var(--muted); white-space: nowrap; }
+.ghost:hover:not(:disabled) { background: var(--accent-soft); color: var(--ink); }
+.solid { display: inline-flex; align-items: center; gap: 6px; border: 0; background: var(--ink); color: var(--bg); border-radius: 10px; padding: 8px 14px; font-size: 14px; font-weight: 600; white-space: nowrap; }
+.solid:hover { opacity: .88; }
+.icon { padding: 8px; }
+
+/* Progress */
+#goal { font-size: 13px; color: var(--faint); font-variant-numeric: tabular-nums; white-space: nowrap; }
+#resultstab.done { background: var(--accent); color: var(--accent-ink); }
+.meter { height: 2px; background: var(--line); border-radius: 2px; overflow: hidden; margin-bottom: 20px; }
+.meter i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .3s ease; }
+
+/* Pair */
+.arena { flex: 1 1 auto; min-height: 0; max-height: min(1100px, calc((min(100vw, clamp(1240px, 72vw, 1720px)) - 68px) / 2 * 1.05)); display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: minmax(0, 1fr); gap: 20px; }
+.side { position: relative; min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+.pick { flex: 1; min-height: 0; display: flex; flex-direction: column; width: 100%; padding: 0; border: 0; background: transparent; text-align: left; border-radius: var(--radius); }
+.pick:focus-visible { outline-offset: 4px; }
+.stage { position: relative; flex: 1; min-height: 140px; background: var(--stage); border-radius: var(--radius); display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; box-shadow: 0 0 0 1px var(--line); transition: box-shadow .15s, transform .15s; }
+.pick:hover .stage { box-shadow: 0 0 0 2px var(--accent), var(--shadow); }
+.pick.picked .stage { box-shadow: 0 0 0 3px var(--accent), var(--shadow); transform: scale(.985); }
+.stage img, .stage video { width: 100%; height: 100%; object-fit: contain; display: block; }
+.stage .text { padding: 28px; font-size: clamp(24px, 3vw, 40px); font-weight: 650; line-height: 1.15; text-align: center; letter-spacing: -.02em; overflow-wrap: anywhere; }
+.stage .textdesc { display: block; margin: -12px 28px 0; max-width: 36ch; color: var(--muted); font-size: 15px; text-align: center; }
+.caption { display: block; padding: 12px 4px 0; }
+.caption .ttl { display: block; margin: 0; font-size: 16px; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.desc { display: block; margin: 2px 0 0; color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.arena.textonly { max-height: 520px; }
+.arena.textonly .stage { background: var(--surface); }
+.arena.textonly .caption { display: none; }
+.arena.blind .caption, .arena.blind .more { display: none; }
+.more { position: absolute; top: 12px; right: 12px; display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%; background: color-mix(in srgb, var(--surface) 82%, transparent); color: var(--muted); box-shadow: 0 0 0 1px var(--line); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); opacity: .85; }
+.more:hover { opacity: 1; color: var(--ink); }
+.more svg { width: 16px; height: 16px; }
+.stagerank { position: absolute; top: 12px; left: 12px; z-index: 1; pointer-events: none; padding: 3px 9px; border-radius: 999px; background: color-mix(in srgb, var(--surface) 82%, transparent); color: var(--ink); font-size: 13px; font-weight: 650; font-variant-numeric: tabular-nums; box-shadow: 0 0 0 1px var(--line); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+#ranktoggle[aria-pressed="true"] { color: var(--accent); }
+
+.actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 4px; padding: 20px 0 0; }
+kbd { display: inline-block; min-width: 22px; padding: 1px 6px; border-radius: 6px; background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 1px 0 1px var(--line); color: var(--muted); font: 600 12px/18px system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
+.ghost kbd { margin-left: 2px; }
+.pickkeys { display: inline-flex; align-items: center; gap: 6px; padding: 8px 10px; font-size: 14px; font-weight: 550; color: var(--muted); }
+.pickkeys kbd + kbd { margin-left: -2px; }
+@media (hover: none), (pointer: coarse) { .actions kbd, .pickkeys { display: none; } }
+
+/* Ranking */
+.list { list-style: none; margin: 0; padding: 0; }
+.row { display: grid; grid-template-columns: 28px 48px minmax(0, 1fr) auto; gap: 14px; align-items: center; width: 100%; text-align: left; border: 0; background: transparent; border-radius: 12px; padding: 8px 10px 8px 4px; }
+.list.textonly .row { grid-template-columns: 28px minmax(0, 1fr) auto; }
+.list.textonly .thumb { display: none; }
+.list li + li .row { margin-top: 2px; }
+.row:hover { background: var(--accent-soft); }
+.rank { font-weight: 650; font-variant-numeric: tabular-nums; color: var(--faint); text-align: right; font-size: 14px; }
+.list li:first-child .rank { color: var(--accent); }
+.thumb { width: 48px; height: 48px; border-radius: 10px; background: var(--stage); display: grid; place-items: center; overflow: hidden; color: var(--muted); box-shadow: 0 0 0 1px var(--line); }
+.thumb img { width: 100%; height: 100%; object-fit: cover; }
+.rowtext { min-width: 0; }
+.rowtext strong { display: block; font-weight: 600; overflow-wrap: anywhere; }
+.rowtext span { display: block; color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.record { font-size: 13px; color: var(--faint); font-variant-numeric: tabular-nums; }
+
+/* Menu */
+.menuwrap { position: relative; }
+.menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 10; min-width: 190px; padding: 6px; background: var(--surface); border-radius: 12px; box-shadow: 0 0 0 1px var(--line), var(--shadow); }
+.menu button { display: block; width: 100%; text-align: left; border: 0; background: transparent; border-radius: 8px; padding: 8px 10px; font-size: 14px; }
+.menu button:hover, .menu button:focus-visible { background: var(--accent-soft); outline: none; }
+.menu hr { border: 0; border-top: 1px solid var(--line); margin: 6px 4px; }
+.menu .danger { color: #c4372d; }
+@media (prefers-color-scheme: dark) { .menu .danger { color: #ff8a80; } }
+
+/* Notice */
+#notice { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); max-width: calc(100% - 32px); padding: 9px 16px; border-radius: 999px; background: var(--ink); color: var(--bg); font-size: 14px; font-weight: 500; box-shadow: var(--shadow); text-align: center; transition: opacity .2s; }
+#notice:empty { opacity: 0; pointer-events: none; padding: 0; }
+
+/* Details */
+dialog { position: fixed; width: min(1080px, calc(100% - 32px)); max-height: 92dvh; padding: 0; border: 0; border-radius: 20px; background: var(--surface); color: var(--ink); box-shadow: 0 24px 80px #0006; overflow: hidden; }
+dialog::backdrop { background: #000000a6; }
+.detail { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr); max-height: 92dvh; }
+#bigstage { background: var(--stage); display: flex; align-items: center; justify-content: center; min-height: 320px; }
+#bigstage img, #bigstage video { width: 100%; max-height: 92dvh; object-fit: contain; display: block; }
+.detailtext { position: relative; padding: 24px 24px 28px; overflow: auto; max-height: 92dvh; }
+#close { position: absolute; top: 12px; right: 12px; z-index: 1; background: color-mix(in srgb, var(--surface) 82%, transparent); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+#close:hover { background: var(--surface); }
+#detailrank { font-size: 13px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+.detailtext h2 { margin: 6px 40px 8px 0; font-size: 24px; font-weight: 650; letter-spacing: -.015em; line-height: 1.2; overflow-wrap: anywhere; }
+#detaildesc { margin: 0; color: var(--muted); white-space: pre-line; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.tag { background: var(--stage); border-radius: 999px; padding: 2px 10px; font-size: 12px; color: var(--muted); }
+dl { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; margin: 22px 0 0; padding-top: 18px; border-top: 1px solid var(--line); }
+dt { font-size: 12px; color: var(--muted); }
+dd { margin: 2px 0 0; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+#detaillink { display: inline-flex; margin-top: 22px; text-decoration: none; }
+#detaillink svg { width: 15px; height: 15px; }
+.detail.textonly { grid-template-columns: 1fr; max-width: 560px; }
+dialog:has(.detail.textonly) { width: min(560px, calc(100% - 32px)); }
+
+@media (max-width: 760px) {
+  .wrap { padding: 0 14px; }
+  #pickview { padding-bottom: 8px; }
+  .bar { min-height: 56px; padding: 10px 0; gap: 6px; }
+  .bar h1 { font-size: 17px; }
+  .meter { margin-bottom: 14px; }
+  .arena { gap: 10px; }
+  .stage { border-radius: 14px; }
+  .pick { border-radius: 14px; }
+  .stage .text { font-size: 20px; padding: 14px; }
+  .stage .textdesc { display: block; margin: -6px 12px 0; font-size: 13px; }
+  .caption { padding-top: 8px; }
+  .caption .ttl { font-size: 14px; }
+  .desc { display: none; }
+  .more { top: 8px; right: 8px; width: 30px; height: 30px; }
+  .stagerank { top: 8px; left: 8px; font-size: 12px; padding: 2px 8px; }
+  .actions { padding-top: 14px; }
+  .detail { grid-template-columns: 1fr; overflow: auto; }
+  #bigstage { min-height: 220px; }
+  #bigstage img, #bigstage video { max-height: 50dvh; }
+  .detailtext { max-height: none; overflow: visible; }
+  .row { grid-template-columns: 24px 44px minmax(0, 1fr) auto; gap: 10px; }
+  .thumb { width: 44px; height: 44px; }
+  .hide-sm { display: none; }
+}
+/* Portrait screens: stack the pair so each item gets the full width. */
+@media (max-aspect-ratio: 4/5), (max-width: 600px) {
+  .arena, .arena.textonly { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); max-height: none; }
+  .caption { padding-top: 6px; }
+}
+/* Short screens such as a phone on its side: drop everything but the pair. */
+@media (max-height: 520px) {
+  #pickview { padding-bottom: 8px; }
+  .bar { min-height: 0; padding: 8px 0; }
+  .bar h1 { font-size: 16px; }
+  .meter { margin-bottom: 10px; }
+  .arena { max-height: none; gap: 12px; }
+  .stage { min-height: 0; }
+  .desc { display: none; }
+  .caption { padding-top: 4px; }
+  .caption .ttl { font-size: 14px; }
+  .actions { padding-top: 6px; }
+  .stage .text { font-size: 22px; padding: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .stage, .meter i, #notice { transition: none; } .pick.picked .stage { transform: none; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section id="pickview" class="view" aria-labelledby="question">
+    <header class="bar">
+      <h1 id="question" tabindex="-1"></h1>
+      <span id="goal" aria-hidden="true"></span>
+      <button id="blind" class="ghost" aria-keyshortcuts="H" aria-pressed="false">
+        <svg id="blindon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+        <svg id="blindoff" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M10.6 5.1A10 10 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-2.2 3.1M6.6 6.6C3.6 8.5 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2M3 3l18 18"/></svg>
+        <span id="blindlabel" class="hide-sm">Hide labels</span>
+      </button>
+      <button id="resultstab" class="ghost" title="See the ranking">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>
+        Ranking
+      </button>
+    </header>
+    <p class="sub" id="instructions"></p>
+    <div class="meter" id="progress" role="progressbar" aria-label="Picks toward a solid ranking" aria-valuemin="0"><i id="meter"></i></div>
+    <div class="arena" id="arena">
+      <div class="side">
+        <button id="leftpick" class="pick" aria-keyshortcuts="ArrowLeft">
+          <span class="stage" id="leftstage"></span>
+          <span class="caption" id="leftcaption"><span class="ttl" id="lefttitle"></span><span class="desc" id="leftdesc"></span></span>
+        </button>
+        <span class="stagerank" id="leftrank" hidden></span>
+        <button class="more" id="leftmore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></button>
+      </div>
+      <div class="side">
+        <button id="rightpick" class="pick" aria-keyshortcuts="ArrowRight">
+          <span class="stage" id="rightstage"></span>
+          <span class="caption" id="rightcaption"><span class="ttl" id="righttitle"></span><span class="desc" id="rightdesc"></span></span>
+        </button>
+        <span class="stagerank" id="rightrank" hidden></span>
+        <button class="more" id="rightmore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></button>
+      </div>
+    </div>
+    <div class="actions">
+      <span class="pickkeys" aria-hidden="true"><kbd>←</kbd><kbd>→</kbd> Pick</span>
+      <button id="undo" class="ghost" aria-keyshortcuts="Z">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg>
+        Undo <kbd aria-hidden="true">Z</kbd>
+      </button>
+      <button id="tie" class="ghost" aria-keyshortcuts="ArrowDown">Tie <kbd aria-hidden="true">↓</kbd></button>
+      <button id="skip" class="ghost" aria-keyshortcuts="Space">Skip <kbd aria-hidden="true">Space</kbd></button>
+      <button id="ranktoggle" class="ghost" aria-keyshortcuts="R" aria-pressed="false"><span>Show ranks</span> <kbd aria-hidden="true">R</kbd></button>
+    </div>
+  </section>
+
+  <section id="resultsview" class="view" aria-labelledby="title" hidden>
+    <header class="bar">
+      <button id="picktab" class="ghost icon" aria-label="Back to picking" title="Back to picking">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      </button>
+      <h1 id="title" tabindex="-1"></h1>
+      <button id="copy" class="solid">Copy results</button>
+      <div class="menuwrap">
+        <button id="menubtn" class="ghost icon" aria-label="More" aria-haspopup="menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/></svg>
+        </button>
+        <div class="menu" id="menu" role="menu" aria-labelledby="menubtn" hidden>
+          <button id="json" role="menuitem" tabindex="-1">Download JSON</button>
+          <button id="csv" role="menuitem" tabindex="-1">Download CSV</button>
+          <button id="import" role="menuitem" tabindex="-1">Load results</button>
+          <hr>
+          <button id="restart" class="danger" role="menuitem" tabindex="-1">Start over</button>
+        </div>
+      </div>
+      <input id="importfile" type="file" accept=".json,application/json" hidden>
+    </header>
+    <ol class="list" id="list"></ol>
+  </section>
+
+  <p id="notice" role="status" aria-live="polite"></p>
+  <div id="live" class="sr-only" aria-live="polite"></div>
+</main>
+
+<dialog id="viewer" aria-labelledby="detailtitle">
+  <button id="close" class="ghost icon" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="detail">
+    <div id="bigstage"></div>
+    <div class="detailtext">
+      <span id="detailrank"></span>
+      <h2 id="detailtitle"></h2>
+      <p id="detaildesc"></p>
+      <div class="tags" id="detailtags"></div>
+      <dl id="facts"></dl>
+      <a id="detaillink" class="ghost" target="_blank" rel="noopener noreferrer" hidden>
+        Open link
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+  </div>
+</dialog>
+
+<script>window.RANK_AND_RATE_CONFIG = __CONFIG__;</script>
+<script>__RANKER__</script>
+<script>__APP__</script>
+</body>
+</html>

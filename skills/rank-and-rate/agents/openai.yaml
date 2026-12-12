@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rank and Rate"
+  short_description: "Rank a list by picking between pairs"
+  default_prompt: "Use $rank-and-rate to build a page where I rank these by picking between two at a time."

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "rank-logo-images",
+    "skills": ["rank-and-rate"],
+    "query": "I have six logo concepts as SVG files in examples/logo-concepts. Help me figure out which ones I like best.",
+    "files": ["examples/logo-concepts/"],
+    "expected_behavior": [
+      "Uses the rank-and-rate skill",
+      "Writes an items.json with one item per logo, using local image paths and a question about the logos",
+      "Runs scripts/build.mjs and checks that the printed item count is 6",
+      "Opens the page or returns items.html, and tells the user about how many picks make a solid ranking and to paste back Copy results"
+    ]
+  },
+  {
+    "name": "rank-text-list",
+    "skills": ["rank-and-rate"],
+    "query": "Rank these product names for me, this-or-that style: Northwind, Bluefin, Cinder, Halcyon, Larkspur, Quill, Tamarack, Vesper.",
+    "files": [],
+    "expected_behavior": [
+      "Uses the rank-and-rate skill",
+      "Writes the eight names as items without inventing descriptions",
+      "Builds the page and gives it to the user without asking them to confirm the list first"
+    ]
+  },
+  {
+    "name": "read-pasted-results",
+    "skills": ["rank-and-rate"],
+    "query": "Done ranking! Here are my results: (contents of evals/files/northwind-logos-results.json)",
+    "files": ["evals/files/northwind-logos-results.json"],
+    "expected_behavior": [
+      "Uses the rank-and-rate skill to read the results",
+      "Leads with Block, Arc and Sunrise in that order, without quoting scores",
+      "Says the ranking is solid because 15 picks exceed the 8 suggested",
+      "Notes that Star and Overlap have fewer comparisons, so their places are less certain"
+    ]
+  },
+  {
+    "name": "two-options-no-trigger",
+    "skills": ["rank-and-rate"],
+    "query": "Which is better for a landing page headline: 'Ship faster' or 'Build with confidence'?",
+    "files": [],
+    "expected_behavior": [
+      "Does not build a ranking page, because there are only two options",
+      "Answers or asks the user directly"
+    ]
+  },
+  {
+    "name": "objective-sort-no-trigger",
+    "skills": ["rank-and-rate"],
+    "query": "Sort these laptops by price and battery life: (a table of 10 laptops with specs)",
+    "files": [],
+    "expected_behavior": [
+      "Does not build a ranking page, because the order comes from data, not taste",
+      "Sorts the table directly"
+    ]
+  },
+  {
+    "name": "ambiguous-shortlist",
+    "skills": ["rank-and-rate"],
+    "query": "I have 12 apartment listings saved. Help me narrow down which one I'd actually want to live in.",
+    "files": [],
+    "expected_behavior": [
+      "Recognizes the choice depends on taste and offers a rank-and-rate page rather than scoring the listings itself",
+      "Asks for the listings (or their links and photos) if they are not provided",
+      "Uses details such as rent and size as item details, not as the ranking"
+    ]
+  }
+]

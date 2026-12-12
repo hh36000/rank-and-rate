@@ -1,0 +1,36 @@
+{
+  "name": "rank-and-rate",
+  "version": "0.2.0",
+  "description": "Turn any list into a ranking by picking between pairs. One offline HTML file, built for people and AI agents.",
+  "repository": "https://github.com/hh36000/rank-and-rate",
+  "private": true,
+  "bin": {
+    "rank-and-rate": "bin/build.mjs"
+  },
+  "scripts": {
+    "build": "node bin/build.mjs",
+    "dev": "node bin/dev.mjs",
+    "test": "node --test",
+    "examples": "node bin/build.mjs examples/ice-cream.json -o dist/ice-cream.html && node bin/build.mjs examples/logo-concepts/items.json -o dist/logo-concepts.html",
+    "skill": "node bin/sync-skill.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "skills",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ranking",
+    "pairwise",
+    "preferences",
+    "comparison",
+    "bradley-terry",
+    "ai-agents"
+  ],
+  "license": "MIT"
+}
